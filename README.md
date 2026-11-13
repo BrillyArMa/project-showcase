@@ -18,3 +18,12 @@ Each project folder explains the problem, the solution, the key decisions, and t
 | **MBJJ** Data System                                      | Web application       | Developer, 2020-2022         | Verification system for student, teacher, and parent eligibility during COVID-19 remote learning.           | [Read details](./mbjj/)                       |
 | **Business Solution Analysis & Data Strategy**            | Business analysis     | Technical Liaison, 2020-2022 | Turned Sales team needs into clear requirements (4+ BRDs) and supported a Big Data migration.               | [Read details](./business-solution-analysis/) |
 | **Extracurricular Registration System** for a high school | Web application       | Developer, 2018-2019         | Dual-portal web app that digitized extracurricular registration and grading.                                | [Read details](./ekskul-registration/)        |
+
+## Tech overview
+
+- **Automation & AI:** n8n, Redis, PostgreSQL, Google API, private inference servers, LM Studio
+- **Web development:** HTML, CSS, Tailwind CSS, PHP, CodeIgniter, jQuery
+- **Databases:** MySQL, Oracle Database, PostgreSQL, Redis
+- **Data & analytics:** Hadoop, Tableau
+- **Analysis & design:** Business Requirement Documents (BRD), Balsamiq wireframes
+- **Tools & infrastructure:** Docker, VPN, Postman, GitHub
