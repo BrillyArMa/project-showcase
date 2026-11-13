@@ -43,3 +43,7 @@ Every folder follows the same structure, so you can scan quickly:
 5. Key decisions and why
 6. Challenges and lessons
 7. Evidence (anonymized screenshots)
+
+---
+
+_Want something similar built for your business? Get in touch via the portfolio website above._
