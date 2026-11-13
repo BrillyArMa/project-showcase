@@ -27,3 +27,7 @@ Each project folder explains the problem, the solution, the key decisions, and t
 - **Data & analytics:** Hadoop, Tableau
 - **Analysis & design:** Business Requirement Documents (BRD), Balsamiq wireframes
 - **Tools & infrastructure:** Docker, VPN, Postman, GitHub
+
+## About confidentiality
+
+Some projects were built for employers or clients. For those, this repository shows the **process, decisions, and outcomes** only. Names, data, screenshots, and system details are anonymized or redrawn. Full walkthroughs may be available on request, subject to the relevant agreements.
