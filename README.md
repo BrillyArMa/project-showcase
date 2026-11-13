@@ -7,3 +7,14 @@ Each project folder explains the problem, the solution, the key decisions, and t
 🌐 Portfolio website: https://brillyarma.github.io/
 
 ---
+
+## Projects
+
+| Project                                                   | Type                  | Role                         | Summary                                                                                                     | Details                                       |
+| --------------------------------------------------------- | --------------------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| **AI WhatsApp Chat Bot** for Cendana Music Studio         | AI & automation (n8n) | Software Engineer, 2026      | Smart chatbot that answers questions and books studio sessions automatically.                               | [Read details](./cendana-whatsapp-bot/)       |
+| **Private LLM Infrastructure & Secure Inference**         | AI infrastructure     | Software Engineer, 2026      | Self-hosted LLM environment with secure VPN access, keeping sensitive data under your control.              | [Read details](./private-llm-infrastructure/) |
+| **RAISA** Reporting & Analysis Integrated System          | Web application       | Developer, 2020-2022         | Centralized reporting platform that replaced inconsistent manual reports from many areas with one database. | [Read details](./raisa/)                      |
+| **MBJJ** Data System                                      | Web application       | Developer, 2020-2022         | Verification system for student, teacher, and parent eligibility during COVID-19 remote learning.           | [Read details](./mbjj/)                       |
+| **Business Solution Analysis & Data Strategy**            | Business analysis     | Technical Liaison, 2020-2022 | Turned Sales team needs into clear requirements (4+ BRDs) and supported a Big Data migration.               | [Read details](./business-solution-analysis/) |
+| **Extracurricular Registration System** for a high school | Web application       | Developer, 2018-2019         | Dual-portal web app that digitized extracurricular registration and grading.                                | [Read details](./ekskul-registration/)        |
