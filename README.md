@@ -31,3 +31,15 @@ Each project folder explains the problem, the solution, the key decisions, and t
 ## About confidentiality
 
 Some projects were built for employers or clients. For those, this repository shows the **process, decisions, and outcomes** only. Names, data, screenshots, and system details are anonymized or redrawn. Full walkthroughs may be available on request, subject to the relevant agreements.
+
+## How each project is documented
+
+Every folder follows the same structure, so you can scan quickly:
+
+1. Summary and results
+2. The problem
+3. The solution
+4. How the system works (diagram)
+5. Key decisions and why
+6. Challenges and lessons
+7. Evidence (anonymized screenshots)
