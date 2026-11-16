@@ -5,6 +5,7 @@ Selected software development, data, and automation projects by **Brilly Arfendo
 Each project folder explains the problem, the solution, the key decisions, and the result, at a level that is safe to share publicly. Source code and client data are not included.
 
 🌐 Portfolio website: https://brillyarma.github.io/
+📬 Available for remote freelance work (GMT+7): `brilly.arma@gmail.com`
 
 ---
 
@@ -46,4 +47,4 @@ Every folder follows the same structure, so you can scan quickly:
 
 ---
 
-_Want something similar built for your business? Get in touch via the portfolio website above._
+_Want something similar built for your business? Get in touch via the portfolio website or the email above._
