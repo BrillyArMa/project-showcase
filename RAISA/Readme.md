@@ -35,3 +35,36 @@ Payment stays manual. The owner prefers to be paid at the studio after the sessi
 - A summary for the customer to confirm before anything is saved.
 - Complaints and a short satisfaction survey.
 - A renter list in Excel, sent to the owner every morning at 07:00.
+
+## How it works
+
+```mermaid
+sequenceDiagram
+    actor C as Customer
+    participant N as n8n workflow
+    participant R as Redis (chat memory)
+    participant A as AI model (private server)
+    participant G as Google Calendar
+    participant S as Google Sheets
+
+    C->>N: Asks about prices or wants to book
+    N->>R: Load recent messages
+    N->>S: Read price list and rules
+    N->>A: Message, context and price list
+    A-->>N: Reply
+    N-->>C: Answer, plus the booking form
+    C->>N: Sends booking details
+    N->>A: Check the details for mistakes
+    N-->>C: Summary, asks for confirmation
+    C->>N: Confirms
+    N->>G: Is this slot free?
+    alt Slot is taken
+        N-->>C: Apology and times that are free
+    else Slot is free
+        N->>G: Create the event
+        N->>S: Add the booking
+        N-->>C: Booking summary
+    end
+```
+
+The order matters here. The assistant repeats the details back and waits for a confirmation before it touches the calendar. A wrong detail is fixed in the chat instead of turning into a wrong booking.
