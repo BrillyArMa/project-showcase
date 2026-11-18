@@ -99,3 +99,11 @@ flowchart LR
 **Details that don't agree.** People type booking details however they like. In one sample chat the time range was 2 PM to 6 PM, but the duration said 2 hours. The assistant caught it and asked which one was right before working out the price.
 
 **Partial overlaps.** A request can clash with an existing booking only in part. If 3 PM to 7 PM is taken, a request for 6 PM to 9 PM has to be refused as well. The assistant apologizes and offers times outside the booked slot.
+
+## Evidence
+
+| ![Price question](whatsapp-bot-cendana/img/price_question.jpg) | ![Calendar check](whatsapp-bot-cendana/img/availability_check.jpg) | ![Booking summary](whatsapp-bot-cendana/img/booking_summary.jpg) |
+|---|---|---|
+| *Price question* | *Availability check* | *Booking summary* |
+
+Screenshots of a sample booking chat, with customer details removed, can be shared on request.
