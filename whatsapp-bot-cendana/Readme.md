@@ -107,3 +107,7 @@ flowchart LR
 | *Price question* | *Availability check* | *Booking summary* |
 
 Screenshots of a sample booking chat, with customer details removed, can be shared on request.
+
+## Tech stack
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white) ![Google Calendar API](https://img.shields.io/badge/Google_Calendar_API-4285F4?style=flat&logo=googlecalendar&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat&logo=googlesheets&logoColor=white) ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Private inference server](https://img.shields.io/badge/Private_inference_server-555555?style=flat)
