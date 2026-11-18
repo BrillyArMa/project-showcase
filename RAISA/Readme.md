@@ -93,3 +93,9 @@ flowchart LR
 | **Redis for conversation memory** | It holds each customer's recent messages for a short while, so the assistant remembers what was already said and doesn't ask the same thing twice. |
 | **The AI runs on a private server** | Chats include names, phone numbers and booking details. A private inference server keeps that data on a server we control instead of sending it to an outside AI provider. |
 | **PostgreSQL for studying usage** | I log interactions so I can see what customers actually ask and improve the assistant from there. |
+
+## Challenges and lessons
+
+**Details that don't agree.** People type booking details however they like. In one sample chat the time range was 2 PM to 6 PM, but the duration said 2 hours. The assistant caught it and asked which one was right before working out the price.
+
+**Partial overlaps.** A request can clash with an existing booking only in part. If 3 PM to 7 PM is taken, a request for 6 PM to 9 PM has to be refused as well. The assistant apologizes and offers times outside the booked slot.
