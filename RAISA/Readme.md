@@ -81,3 +81,15 @@ flowchart LR
     N --> P[("PostgreSQL<br/>interaction log for analysis")]
     N -->|"07:00 every day"| O(["Owner receives the renter list as Excel"])
 ```
+
+## Key decisions
+
+| Decision | Why |
+|---|---|
+| **Prices and bookings live in Google Sheets** | The owner can change a price or look through the renter list without touching a database or asking me. |
+| **Google Calendar decides what's free** | Each confirmed booking becomes an event under the renter's name, and every new request is checked against it. Overlapping bookings get turned down in the chat, and no one has to read dates and hours off a list by eye. |
+| **Confirm first, check second** | The assistant repeats the details back before it touches the calendar, so mistakes are caught early. |
+| **Payment stays manual** | The owner takes payment at the studio after the session, so there is nothing for the workflow to verify. I only automated what the business needed. |
+| **Redis for conversation memory** | It holds each customer's recent messages for a short while, so the assistant remembers what was already said and doesn't ask the same thing twice. |
+| **The AI runs on a private server** | Chats include names, phone numbers and booking details. A private inference server keeps that data on a server we control instead of sending it to an outside AI provider. |
+| **PostgreSQL for studying usage** | I log interactions so I can see what customers actually ask and improve the assistant from there. |
