@@ -111,3 +111,7 @@ Screenshots of a sample booking chat, with customer details removed, can be shar
 ## Tech stack
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white) ![Google Calendar API](https://img.shields.io/badge/Google_Calendar_API-4285F4?style=flat&logo=googlecalendar&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat&logo=googlesheets&logoColor=white) ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Private inference server](https://img.shields.io/badge/Private_inference_server-555555?style=flat)
+
+## Where this fits
+
+The same setup works for any business that runs on appointments or rentals: salons, clinics and doctors' practices, sports courts (football, padel), photo and recording studios, meeting rooms and co-working spaces, equipment and vehicle rental, barbershops and spas, tutoring and coaching sessions.
