@@ -118,7 +118,7 @@ The same setup works for any business that runs on appointments or rentals: salo
 
 ## Need something similar?
 
-I build web applications and automation workflows for small businesses. Available for remote freelance work (GMT+7).
+I build web applications and automation workflows that fit how your team or business actually works. Available for remote freelance work (GMT+7).
 
 📬 `brilly.arma@gmail.com`
 
