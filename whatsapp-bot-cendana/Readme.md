@@ -102,7 +102,7 @@ flowchart LR
 
 ## Evidence
 
-| ![Price question](whatsapp-bot-cendana/img/price_question.jpg) | ![Calendar check](whatsapp-bot-cendana/img/availability_check.jpg) | ![Booking summary](whatsapp-bot-cendana/img/booking_summary.jpg) |
+| ![Price question](img/price_question.jpg) | ![Calendar check](img/availability_check.jpg) | ![Booking summary](img/booking_summary.jpg) |
 |---|---|---|
 | *Price question* | *Availability check* | *Booking summary* |
 
