@@ -115,3 +115,11 @@ Screenshots of a sample booking chat, with customer details removed, can be shar
 ## Where this fits
 
 The same setup works for any business that runs on appointments or rentals: salons, clinics and doctors' practices, sports courts (football, padel), photo and recording studios, meeting rooms and co-working spaces, equipment and vehicle rental, barbershops and spas, tutoring and coaching sessions.
+
+## Need something similar?
+
+I build web applications and automation workflows for small businesses. Available for remote freelance work (GMT+7).
+
+📬 `brilly.arma@gmail.com`
+
+🌐 [Portfolio website](https://brillyarma.github.io/) · [← Back to all projects](../README.md)
