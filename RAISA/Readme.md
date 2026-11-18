@@ -68,3 +68,16 @@ sequenceDiagram
 ```
 
 The order matters here. The assistant repeats the details back and waits for a confirmation before it touches the calendar. A wrong detail is fixed in the chat instead of turning into a wrong booking.
+
+### Architecture
+
+```mermaid
+flowchart LR
+    C(["Customer on WhatsApp"]) <--> N["n8n workflow"]
+    N <--> R[("Redis<br/>short-term chat memory")]
+    N <--> A["Private inference server<br/>AI model"]
+    N <--> G["Google Calendar<br/>availability and bookings"]
+    N <--> S["Google Sheets<br/>price list, rules, renter list"]
+    N --> P[("PostgreSQL<br/>interaction log for analysis")]
+    N -->|"07:00 every day"| O(["Owner receives the renter list as Excel"])
+```
