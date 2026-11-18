@@ -16,3 +16,7 @@
 - **89%** of the booking steps are now handled automatically. This counts steps in the booking process that no longer need an admin (price questions, house rules, availability checks, recording the booking, calculating the total, complaints and survey, the daily renter list). Payment is the one part left manual, on purpose.
 - **Rp120,000 per month (~US$7)** in extra staffing the owner no longer needs. The owner had planned to pay Rp30,000 a week for someone to cover the WhatsApp channel.
 - **Replies at any hour.** Customers get an answer straight away instead of waiting for an admin who may be busy.
+
+## The problem
+
+Cendana Music Studio ran its WhatsApp by hand. Every question about prices, rules or free slots, and every booking, went through an admin. When the admin was busy, replies could take hours, and it was easy to misread a date or a time while checking the schedule by eye. The owner was planning to pay someone extra just to look after the chat.
