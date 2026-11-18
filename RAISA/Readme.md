@@ -20,3 +20,9 @@
 ## The problem
 
 Cendana Music Studio ran its WhatsApp by hand. Every question about prices, rules or free slots, and every booking, went through an admin. When the admin was busy, replies could take hours, and it was easy to misread a date or a time while checking the schedule by eye. The owner was planning to pay someone extra just to look after the chat.
+
+## The solution
+
+I built an n8n workflow that connects WhatsApp to an AI model running on a private server. The assistant answers from the studio's price list and rules, and checks Google Calendar for free slots. It works out the total, discounts included, and writes each confirmed booking to the calendar and a spreadsheet.
+
+Payment stays manual. The owner prefers to be paid at the studio after the session, so I left that part alone.
