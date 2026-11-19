@@ -75,3 +75,15 @@ Not everyone can do everything. Access depends on the role:
 | Me, as developer | Wrote all of the code: the forms, the calculations, access by role, filtering and Excel export |
 | Business process analysts | Worked out the reporting process the application had to follow |
 | Testing team | Tested logging in, entering dummy data, filtering and downloading the results |
+
+## Key decisions
+ 
+| Decision | Why |
+|---|---|
+| **One central application instead of forms and spreadsheets** | Three of the four problems came from people typing the same things in their own way. One system with standard forms gives every outlet the same format. |
+| **Data goes straight to head office** | Outlets submit once and head office receives it immediately. The area team no longer collects and re-sends files, but can still see what each outlet submitted, and head office checks the summary instead of the whole dataset. |
+| **The app does the calculating** | Percentages for backchecking and targets are worked out automatically, with a preview before submission and a final value after. Nobody recalculates by hand, and there is less room for arithmetic mistakes. |
+| **Excel upload with a locked-down template** | The people filling in the forms asked for a faster way than typing every answer. The template uses dropdown lists in every cell, so names and answers stay consistent, and the server still checks everything that arrives. |
+| **Access by role and region** | Outlets fill in, supervisors approve and see only their own region, and only selected roles see revenue values. Sensitive numbers stay with the people who need them. |
+| **Filters plus Excel export instead of building every report** | Analysts already work in Excel, Tableau or Power BI. I let them pull exactly the data they need and take it into the tools they know, rather than trying to replace those tools. |
+| **Internal hosting behind VPN** | The data belongs to the company and stays inside its network. |
