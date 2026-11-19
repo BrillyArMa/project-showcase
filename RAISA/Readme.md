@@ -109,8 +109,8 @@ This is an internal Telkomsel system, so these are wireframes from the design ph
 | ![Login screen](img/raisa-1-login.png) | ![Menu for a supervisor](img/raisa-2-menu.png) |
 |---|---|
 | *Login screen* | *The menu for a supervisor: daily, weekly and monthly checklists, plus reporting* |
-| ![A monthly checklist form](img/raisa-3-checklist.png) | ![A monthly checklist form](img/raisa-3-checklist-dorpdown.png) |
-| *A monthly checklist form. The outlet and date are chosen at the top, then each question gets one answer.* |
+| ![A monthly checklist form](img/raisa-3-checklist.png) | ![A monthly checklist form](img/raisa-6-categories.png) |
+| *A monthly checklist form. The outlet and date are chosen at the top, then each question gets one answer.* | Questions are grouped into categories, picked from a dropdown |
 | ![Confirmation before saving](img/raisa-4-confirm.png) | ![Reporting results](img/raisa-5-reporting.png) |
 | *A warning before saving: the data can't be changed afterwards* | *Reporting: filter by area, region, outlet and date, then view or download* |
 
