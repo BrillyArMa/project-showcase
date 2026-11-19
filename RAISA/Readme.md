@@ -87,3 +87,17 @@ Not everyone can do everything. Access depends on the role:
 | **Access by role and region** | Outlets fill in, supervisors approve and see only their own region, and only selected roles see revenue values. Sensitive numbers stay with the people who need them. |
 | **Filters plus Excel export instead of building every report** | Analysts already work in Excel, Tableau or Power BI. I let them pull exactly the data they need and take it into the tools they know, rather than trying to replace those tools. |
 | **Internal hosting behind VPN** | The data belongs to the company and stays inside its network. |
+
+## Challenges and lessons
+ 
+**Making the numbers agree, everywhere.** This was the hardest part. The forms have a lot of questions, and a single wrong formula is enough to lose people's trust. Users can press a button to preview their score before they submit, and that preview is calculated in the browser with jQuery. After submitting, the final score is calculated again. If the preview said 70% and the saved result said something else, that would be a serious mistake. Even when those two matched each other, a hand calculation could still disagree with both. So I tested every form against all three until they agreed, and outlets now see the same number before and after they submit.
+ 
+**Filling in by Excel upload.** The forms have a lot of questions, and the people who fill them in asked for another way besides typing in the app: upload an Excel file and let the values appear from it. I took that on, even though it brought the old risk back, because a spreadsheet can be filled in wrongly just like the old forms were. So I built the Excel template with a dropdown list in every cell, which keeps outlet names, region names and the answers to every question consistent right to the end.
+ 
+On the server, the uploaded values had to land in exactly the right columns and database fields. One wrong mapping would give wrong results, so I checked each column against the form it belonged to. I also had to assume someone might type something odd or harmful into a cell, such as a command that deletes a table or a whole database. To protect the system, the upload only accepts Excel files, and the values inside are filtered for characters that could be used to run commands. Everything that arrives is validated and treated as plain data, never as something to run.
+ 
+**The download has to match the screen.** Data can be exported to Excel, and the values in the file must be exactly what the application shows. I checked the exported files against the screen for the same filters, so analysts can trust what they take into Excel, Tableau or Power BI.
+ 
+**Guest and login modes.** Visitors who aren't logged in see much the same menus, but some of them need a login. Redirecting from the menu isn't enough, because someone could paste a link copied from a logged-in user. Every protected page checks the user's session itself before it shows anything, so a copied link doesn't open the door.
+ 
+**Seeing only your own region.** Access is limited by region as well as by role. A supervisor can view and approve the revenue handover records of their own region only. If a supervisor tries to open another region's records, nothing is shown.
