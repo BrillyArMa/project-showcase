@@ -106,10 +106,18 @@ On the server, the uploaded values had to land in exactly the right columns and 
  
 This is an internal Telkomsel system, so these are wireframes from the design phase with sample data, not screenshots of the live system.
  
-| ![Login screen](./img/raisa-1-login.png) | ![Menu for a supervisor](./img/raisa-2-menu.png) |
+| ![Login screen](img/raisa-1-login.png) | ![Menu for a supervisor](img/raisa-2-menu.png) |
 |---|---|
 | *Login screen* | *The menu for a supervisor: daily, weekly and monthly checklists, plus reporting* |
-| ![A monthly checklist form](./img/raisa-3-checklist.png) | ![Confirmation before saving](./img/raisa-4-confirm.png) |
+| ![A monthly checklist form](img/raisa-3-checklist.png) | ![Confirmation before saving](img/raisa-4-confirm.png) |
 | *A monthly checklist form. The outlet and date are chosen at the top, then each question gets one answer.* | *A warning before saving: the data can't be changed afterwards* |
-| ![Reporting results](./img/raisa-5-reporting.png) | |
+| ![Reporting results](img/raisa-5-reporting.png) | |
 | *Reporting: filter by area, region, outlet and date, then view or download* | |
+
+## Need something similar?
+ 
+I build web applications and automation workflows that fit how your team or business actually works. Available for remote freelance work (GMT+7).
+ 
+📬 `brilly.arma@gmail.com`
+ 
+🌐 [Portfolio website](https://brillyarma.github.io/) · [← Back to all projects](../README.md)
