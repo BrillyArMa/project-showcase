@@ -101,3 +101,15 @@ On the server, the uploaded values had to land in exactly the right columns and 
 **Guest and login modes.** Visitors who aren't logged in see much the same menus, but some of them need a login. Redirecting from the menu isn't enough, because someone could paste a link copied from a logged-in user. Every protected page checks the user's session itself before it shows anything, so a copied link doesn't open the door.
  
 **Seeing only your own region.** Access is limited by region as well as by role. A supervisor can view and approve the revenue handover records of their own region only. If a supervisor tries to open another region's records, nothing is shown.
+
+## Evidence
+ 
+This is an internal Telkomsel system, so these are wireframes from the design phase with sample data, not screenshots of the live system.
+ 
+| ![Login screen](./img/raisa-1-login.png) | ![Menu for a supervisor](./img/raisa-2-menu.png) |
+|---|---|
+| *Login screen* | *The menu for a supervisor: daily, weekly and monthly checklists, plus reporting* |
+| ![A monthly checklist form](./img/raisa-3-checklist.png) | ![Confirmation before saving](./img/raisa-4-confirm.png) |
+| *A monthly checklist form. The outlet and date are chosen at the top, then each question gets one answer.* | *A warning before saving: the data can't be changed afterwards* |
+| ![Reporting results](./img/raisa-5-reporting.png) | |
+| *Reporting: filter by area, region, outlet and date, then view or download* | |
