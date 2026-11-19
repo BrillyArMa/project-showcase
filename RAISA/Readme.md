@@ -21,3 +21,12 @@
 - **Scale.** In 2021 the system served about 400 GraPARI outlets across four regional areas, with roughly 3,000 staff. These are approximate figures from that year.
 - **Recognition.** It won the **Best Application of Sales Directorate** award in 2020, presented by the Vice President in office at the time.
 - **Staying power.** As far as I know it is still in use today. After the award it kept growing, and extra menus were added so that other Telkomsel divisions could use it too.
+
+## The problem
+ 
+Before RAISA, the head office sent a Google Form link to the area teams, who passed it on to each outlet to fill in. Four things kept going wrong:
+ 
+1. **Outlet names didn't match.** Typos and different spellings meant the area team had to check and correct the data before sending it to head office, and mistakes still slipped through.
+2. **Numbers were written in different ways.** Scores and currency used "." or "," or no separator at all, so the area team had to clean those up before sending too.
+3. **Totals were worked out by hand.** After an outlet submitted, revenue and target achievement had to be recalculated manually by the area team, which was harder still when the number formats didn't agree.
+4. **Pulling out specific data was painful.** A spreadsheet couldn't give you just one period or a few outlets. The area team downloaded everything and filtered it afterwards, which took a lot of effort when dates and outlet names were written differently.
