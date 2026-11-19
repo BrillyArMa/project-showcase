@@ -64,6 +64,14 @@ Not everyone can do everything. Access depends on the role:
  
 | Role | What they can do |
 |---|---|
-| Outlet staff and team leaders | Fill in the daily brief and debrief and the weekly backchecking |
+| GraPARI staff and team leaders | Fill in the daily brief and debrief and the weekly backchecking |
 | Supervisors | Approve and view the monthly revenue handover for their own region |
 | Selected management roles | See the revenue values |
+
+## Who did what
+ 
+| Who | What they did |
+|---|---|
+| Me, as developer | Wrote all of the code: the forms, the calculations, access by role, filtering and Excel export |
+| Business process analysts | Worked out the reporting process the application had to follow |
+| Testing team | Tested logging in, entering dummy data, filtering and downloading the results |
