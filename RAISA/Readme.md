@@ -30,3 +30,19 @@ Before RAISA, the head office sent a Google Form link to the area teams, who pas
 2. **Numbers were written in different ways.** Scores and currency used "." or "," or no separator at all, so the area team had to clean those up before sending too.
 3. **Totals were worked out by hand.** After an outlet submitted, revenue and target achievement had to be recalculated manually by the area team, which was harder still when the number formats didn't agree.
 4. **Pulling out specific data was painful.** A spreadsheet couldn't give you just one period or a few outlets. The area team downloaded everything and filtered it afterwards, which took a lot of effort when dates and outlet names were written differently.
+
+## The solution
+ 
+RAISA is a web application that replaced the forms and spreadsheets with one central system. Outlets enter their reports in standard forms, the percentages are calculated by the app, and everything lands in one database. The question lists, number formats and the list of GraPARI locations are built into the forms, and the steps run in a fixed order, so there is only one right way to fill them in.
+ 
+The system is internal. It is reachable only over VPN, and it is hosted and maintained on Telkomsel's own servers.
+ 
+**What it handles**
+ 
+- **Daily:** compiling the outlets' brief and debrief activity
+- **Weekly:** backchecking, where an outlet's work, data, reports or procedures are re-checked, verified and validated. The percentage is calculated automatically.
+- **Monthly:** approval of the revenue handover minutes and the sales target each outlet achieved.
+- **Live percentages:** an estimate of the final percentage before the user submits, and the final value after submission.
+- **Filtering and export:** filter by date, month or outlet, then download the result as Excel for further analysis in Excel, Tableau or Power BI.
+- **Two ways to fill in:** type directly in the app, or upload an Excel template and let the values appear from it.
+- **Guest and login modes:** the menus look much the same for everyone, but protected ones, such as the revenue handover minutes, ask for a login first.
