@@ -46,3 +46,24 @@ The system is internal. It is reachable only over VPN, and it is hosted and main
 - **Filtering and export:** filter by date, month or outlet, then download the result as Excel for further analysis in Excel, Tableau or Power BI.
 - **Two ways to fill in:** type directly in the app, or upload an Excel template and let the values appear from it.
 - **Guest and login modes:** the menus look much the same for everyone, but protected ones, such as the revenue handover minutes, ask for a login first.
+
+## How it works
+ 
+```mermaid
+flowchart LR
+    A["Outlet staff<br/>or team leader"] -->|"Daily: brief and debrief<br/>Weekly: backchecking"| APP["RAISA web app<br/>(internal, via VPN)"]
+    A -->|"Or: upload an Excel template"| APP
+    S["Supervisor"] -->|"Monthly: approves<br/>revenue handover"| APP
+    APP -->|"Percentages calculated<br/>automatically"| DB[("Central database")]
+    DB --> F["Filter by date,<br/>month or outlet"]
+    F --> X["Excel download"]
+    X --> BI["Analysis in Excel,<br/>Tableau or Power BI"]
+```
+ 
+Not everyone can do everything. Access depends on the role:
+ 
+| Role | What they can do |
+|---|---|
+| Outlet staff and team leaders | Fill in the daily brief and debrief and the weekly backchecking |
+| Supervisors | Approve and view the monthly revenue handover for their own region |
+| Selected management roles | See the revenue values |
