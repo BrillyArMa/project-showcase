@@ -56,12 +56,22 @@ Everyone has a different level of access:
 | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Visitors (no login)                | Browse the activities, teachers, schedules, photos and news.                                                                                                                                     |
 | Students                           | Everything a visitor can, plus sign up for an activity and see their own grades.                                                                                                                 |
-| Activity teachers                  | Give grades and post news. In the admin panel they only see the News and Grades menus.                                                                                                          |
+| Activity teachers                  | Give grades and post news. In the admin panel they only see the News and Grades menus.                                                                                                           |
 | Head and deputy of student affairs | Hold the superuser account: they see every menu, manage activity descriptions and schedules, manage the list of users and access rights, create accounts, and help when a password is forgotten. |
 
 ## Who did what
 
 | Who                                                   | What they did                                                                                            |
 | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Me, as developer                                      | Built the whole application, then handed the superuser account to the head and deputy of student affairs. |
+| Me, as developer                                      | Built the whole application, then handed the superuser account to the head and deputy of student affairs.|
 | The school's vice principal and student affairs staff | Helped introduce the application to students and teachers. |        
+
+## Key decisions
+
+| Decision                                             | Why                                                                                                                                                                        |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Information is public, login is only for actions** | The problem was that students couldn't find information. Anyone can read about the activities, and a login is only needed to sign up, give grades or post news.            |
+| **Student affairs staff create the accounts**        | Extracurriculars are compulsory for every student, so staff create the accounts for all new students and each teacher. Every account belongs to a real student or teacher. |
+| **Teachers post their own news**                     | Each teacher publishes news about their own activity, so announcements stay current without waiting for someone else.                                                      |
+| **Teachers only see what they need**                 | Activity teachers can only open the news and grades menus. The list of users and the access settings belong to the superuser account.                                      |
+| **A score plus written feedback**                    | Teachers can give a number and also explain what to improve, so students learn more than just the result.                                                                  |
