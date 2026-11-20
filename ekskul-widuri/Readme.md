@@ -99,3 +99,11 @@ The public menu still shows a "register" link left over from an early version. I
 ## Where this fits
 
 The same approach suits any place that publishes activities, takes sign-ups and tracks participants: schools, universities and student organizations, sports clubs, training centers, and community groups.
+
+## Need something similar?
+
+I build web applications and automation workflows that fit how your team or business actually works. Available for remote freelance work (GMT+7).
+
+📬 `brilly.arma@gmail.com`
+
+🌐 [Portfolio website](https://brillyarma.github.io/) · [← Back to all projects](../README.md)
