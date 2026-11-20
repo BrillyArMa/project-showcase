@@ -22,3 +22,7 @@
 ## The problem
 
 Extracurricular activities are compulsory for every student at SMA Widuri, but students had a hard time finding out how to join one and when it met. One new student almost never attended any activity for a whole semester because the information never reached them.
+
+## The solution
+
+Widuri Ekskul is a public website. Anyone can browse the activities, their teachers, schedules, photos and news, without logging in. Students log in to sign up for an activity and see their grades. Teachers log in to give grades and post news. Student affairs staff create the accounts, keep the activity pages up to date and help when someone forgets a password.
