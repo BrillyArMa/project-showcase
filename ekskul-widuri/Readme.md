@@ -54,7 +54,14 @@ Everyone has a different level of access:
 
 | Who                                | What they can do                                                                                                                                                                                |
 | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Visitors (no login)                | Browse the activities, teachers, schedules, photos and news                                                                                                                                     |
-| Students                           | Everything a visitor can, plus sign up for an activity and see their own grades                                                                                                                 |
+| Visitors (no login)                | Browse the activities, teachers, schedules, photos and news.                                                                                                                                     |
+| Students                           | Everything a visitor can, plus sign up for an activity and see their own grades.                                                                                                                 |
 | Activity teachers                  | Give grades and post news. In the admin panel they only see the News and Grades menus.                                                                                                          |
-| Head and deputy of student affairs | Hold the superuser account: they see every menu, manage activity descriptions and schedules, manage the list of users and access rights, create accounts, and help when a password is forgotten |
+| Head and deputy of student affairs | Hold the superuser account: they see every menu, manage activity descriptions and schedules, manage the list of users and access rights, create accounts, and help when a password is forgotten. |
+
+## Who did what
+
+| Who                                                   | What they did                                                                                            |
+| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Me, as developer                                      | Built the whole application, then handed the superuser account to the head and deputy of student affairs. |
+| The school's vice principal and student affairs staff | Helped introduce the application to students and teachers. |        
