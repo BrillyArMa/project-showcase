@@ -12,3 +12,9 @@
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Public web application](https://img.shields.io/badge/Public_web_application-555555?style=flat)
 
 > ℹ️ **Status:** No longer online. The site ran until about 2019-2020, when the server and domain were no longer renewed.
+
+## Results
+
+- **Scale.** About 270 students, around nine extracurricular activities (each with its own teacher), and two teachers from student affairs, the head and the deputy. These are approximate figures from memory.
+- **Real use.** The school liked it and kept using it from 2018 to 2019. It started in 2017 as a university assignment.
+- **Information in one place.** How to join an activity and when it meets, which students used to struggle to find out, were now on one site that anyone could open.
