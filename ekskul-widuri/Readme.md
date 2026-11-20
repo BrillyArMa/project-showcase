@@ -75,3 +75,9 @@ Everyone has a different level of access:
 | **Teachers post their own news**                     | Each teacher publishes news about their own activity, so announcements stay current without waiting for someone else.                                                      |
 | **Teachers only see what they need**                 | Activity teachers can only open the news and grades menus. The list of users and the access settings belong to the superuser account.                                      |
 | **A score plus written feedback**                    | Teachers can give a number and also explain what to improve, so students learn more than just the result.                                                                  |
+
+## Challenges and lessons
+
+**A public application has to be careful.** Anyone on the internet can try to use it. Logins work with sessions, text input is filtered for special characters that could be used to run commands, and uploads have a size limit, because teachers add photos and videos together with their descriptions and news.
+
+**Planning for after I left.** The site stopped when I started working and no one at the school could look after it, including renewing the server and the school's domain. It taught me to talk about hosting costs and handover with the client from the start: who pays for the server and the domain, and who looks after the application once I'm gone.
