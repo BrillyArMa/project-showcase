@@ -18,3 +18,7 @@
 - **Scale.** About 270 students, around nine extracurricular activities (each with its own teacher), and two teachers from student affairs, the head and the deputy. These are approximate figures from memory.
 - **Real use.** The school liked it and kept using it from 2018 to 2019. It started in 2017 as a university assignment.
 - **Information in one place.** How to join an activity and when it meets, which students used to struggle to find out, were now on one site that anyone could open.
+
+## The problem
+
+Extracurricular activities are compulsory for every student at SMA Widuri, but students had a hard time finding out how to join one and when it met. One new student almost never attended any activity for a whole semester because the information never reached them.
