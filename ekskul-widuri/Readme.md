@@ -95,3 +95,7 @@ Screenshots of the application when it was live. The student view uses a test ac
 |  _The public news page_                                |   _Managing activity news in the admin panel_                                                                 |
 
 The public menu still shows a "register" link left over from an early version. In practice, accounts were always created by student affairs staff.
+
+## Where this fits
+
+The same approach suits any place that publishes activities, takes sign-ups and tracks participants: schools, universities and student organizations, sports clubs, training centers, and community groups.
