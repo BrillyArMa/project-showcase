@@ -81,3 +81,17 @@ Everyone has a different level of access:
 **A public application has to be careful.** Anyone on the internet can try to use it. Logins work with sessions, text input is filtered for special characters that could be used to run commands, and uploads have a size limit, because teachers add photos and videos together with their descriptions and news.
 
 **Planning for after I left.** The site stopped when I started working and no one at the school could look after it, including renewing the server and the school's domain. It taught me to talk about hosting costs and handover with the client from the start: who pays for the server and the domain, and who looks after the application once I'm gone.
+
+## Evidence
+
+Screenshots of the application when it was live. The student view uses a test account, photos are blurred, and personal details are hidden. The admin panel is shown with the superuser account, so every menu is visible; activity teachers only see News and Grades.
+
+| ![Public home page](img/ekskul-1-home.png)                                     |   <img src="img/ekskul-2-mobile.png" alt="The site on a smartphone" width="260">   |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| _The public home page (photos blurred)_                                          | _The same site on a smartphone (photos blurred)_                      |
+| ![Student score summary](img/ekskul-3-student-score.png)                                | ![Entering score](img/ekskul-4-fill-score.png)            |
+| _A student's score summary_                                     | _The scoring page in the admin panel (personal details hidden)_ |
+| ![Public_news_page](img/ekskul-5-news.png)    | ![Managing news](img/ekskul-6-managing-news.png)                                                                  |
+|  _The public news page_                                |   _Managing activity news in the admin panel_                                                                 |
+
+The public menu still shows a "register" link left over from an early version. In practice, accounts were always created by student affairs staff.
