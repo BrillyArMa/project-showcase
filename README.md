@@ -19,7 +19,7 @@ Each project folder explains the problem, the solution, the key decisions, and t
 | **RAISA** Reporting & Analysis Integrated System          | Web application       | Developer, 2020-2022         | Centralized reporting platform that replaced inconsistent manual reports from many areas with one database. | [Read details](./RAISA)                      |
 | **MBJJ** Data System                                      | Web application       | Developer, 2020-2022         | Verification system for student, teacher, and parent eligibility during COVID-19 remote learning.           | [Read details](./mbjj/)                       |
 | **Business Solution Analysis & Data Strategy**            | Business analysis     | Technical Liaison, 2020-2022 | Turned Sales team needs into clear requirements (4+ BRDs) and supported a Big Data migration.               | [Read details](./business-solution-analysis/) |
-| **Extracurricular Registration System** for a high school | Web application       | Developer, 2018-2019         | Dual-portal web app that digitized extracurricular registration and grading.                                | [Read details](./ekskul-registration/)        |
+| **Extracurricular Registration System** for a high school | Web application       | Developer, 2018-2019         | Dual-portal web app that digitized extracurricular registration and grading.                                | [Read details](./ekskul-widuri/)        |
 
 ## Tech overview
 
