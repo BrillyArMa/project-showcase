@@ -1,5 +1,7 @@
 # Widuri Ekskul: Extracurricular Registration & Information System
 
+![Ekskul Widuri Picture](https://brillyarma.github.io/assets/img/ekskul.png)
+
 > A website for a high school's extracurricular activities. Students find the activities, sign up online and see their grades, and teachers run their own pages.
 
 | **Role:**    | Developer                                             |
