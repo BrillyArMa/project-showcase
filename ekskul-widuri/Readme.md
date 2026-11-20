@@ -37,3 +37,24 @@ Widuri Ekskul is a public website. Anyone can browse the activities, their teach
 - **Teacher tools:** give grades, and post news with photos and videos
 - **Admin tools:** manage activity descriptions and schedules, users and access rights
 - **Mobile friendly:** works on a smartphone as well as a computer
+
+## How it works
+
+```mermaid
+flowchart LR
+    V["Visitors<br/>(no login)"] -->|"browse"| P["Public pages<br/>activities, teachers, schedules, news"]
+    ST["Students"] -->|"sign up, see grades"| M["Logged-in area"]
+    T["Activity teachers"] -->|"grade, post news"| M
+    A["Student affairs<br/>(superuser)"] -->|"manage pages and access,<br/>create accounts,<br/>reset passwords"| M
+    M --> DB[("Database")]
+    P --> DB
+```
+
+Everyone has a different level of access:
+
+| Who                                | What they can do                                                                                                                                                                                |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Visitors (no login)                | Browse the activities, teachers, schedules, photos and news                                                                                                                                     |
+| Students                           | Everything a visitor can, plus sign up for an activity and see their own grades                                                                                                                 |
+| Activity teachers                  | Give grades and post news. In the admin panel they only see the News and Grades menus.                                                                                                          |
+| Head and deputy of student affairs | Hold the superuser account: they see every menu, manage activity descriptions and schedules, manage the list of users and access rights, create accounts, and help when a password is forgotten |
