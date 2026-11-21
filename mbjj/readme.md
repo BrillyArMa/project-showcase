@@ -67,3 +67,9 @@ flowchart LR
 | **Only filtered data enters the database** | The IT team filters the government data first, so the database only holds the Telkomsel customers who matter for this program. |
 | **Load every hour** | The data is large and the time to load it varied. An hour was a safe window for a load to finish completely. |
 | **Not found means escalate** | If a number isn't on the list, the agent has a clear next step: escalate to IT so the customer can be added. |
+
+## Challenges and lessons
+ 
+**Making sure the load really finishes, into the right tables.** The volume of data was large, and loading time was unpredictable. The cron job had to run to the end without errors in its log and fill the correct tables. An hourly schedule gave it a safe margin, and I checked the logs to confirm each run finished.
+ 
+**Phone numbers typed in different ways.** Agents typed the number as `0812...` or as `62812...`, depending on habit. The lookup had to give the same answer either way, so I handled both formats.
