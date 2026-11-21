@@ -81,3 +81,11 @@ This is an internal system built around personal data, so no screenshots are sho
 ## Where this fits
  
 The same approach suits any support team that needs to check a list quickly, such as eligibility checks, memberships, subsidies or loyalty programs, and any setup where a partner sends data that has to be loaded into a database on a schedule.
+
+## Need something similar?
+ 
+I build web applications and automation workflows that fit how your team or business actually works. Available for remote freelance work (GMT+7).
+ 
+📬 `brilly.arma@gmail.com`
+ 
+🌐 [Portfolio website](https://brillyarma.github.io/) · [← Back to all projects](../README.md)
