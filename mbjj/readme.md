@@ -21,3 +21,31 @@
 During the pandemic, Telkomsel gave free internet quota to students, teachers, university students and lecturers across Indonesia, to support learning from home. Who qualified depended on lists built from government data.
  
 When someone who should have received the quota said they hadn't, customer service needed to know whether that person was on the list. Checking meant opening the database and knowing how to query it, which is not what customer service staff are there to do.
+
+## The solution
+ 
+The data came from two government sources. Kemendikbud provided data on schools, students and teachers, and Dukcapil provided population data for people who were students or teachers. Telkomsel's IT team filtered it down to Telkomsel customers and worked out who qualified for the free quota. My part started from there.
+ 
+I built the Oracle database, and a cron job that loads the filtered data into its tables automatically every hour. Then I designed and built a new menu in a web application that customer service already used. An agent types the customer's phone number (MSISDN) and the result appears. If the number isn't on the list, the agent escalates to the IT team so the customer can be added.
+ 
+The free quota program has since ended, and as far as I know the tool is no longer used.
+ 
+**What it handles**
+ 
+- Automatic hourly loading of the filtered data into an Oracle database
+- A lookup menu inside the web application that customer service already knew
+- Phone numbers typed in either format, starting with 0 or with the country code 62
+- A clear next step when a number is not found: escalate to IT
+
+## How it works
+ 
+```mermaid
+flowchart LR
+    K["Kemendikbud<br/>school, student and teacher data"] --> IT["Telkomsel IT team<br/>keeps Telkomsel customers<br/>and checks eligibility"]
+    D["Dukcapil<br/>population data"] --> IT
+    IT --> CJ["Cron job<br/>(runs every hour)"]
+    CJ --> DB[("Oracle database")]
+    CS["Customer service agent"] -->|"types the phone number"| MENU["New menu in the<br/>existing web application"]
+    MENU -->|"looks up"| DB
+    MENU -->|"not found"| IT
+```
