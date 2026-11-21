@@ -1,8 +1,15 @@
 # MBJJ (Merdeka Belajar Jarak Jauh) Data System
+
+![MBJJ Picture](https://github.com/BrillyArMa/BrillyArMa.github.io/blob/bb9a9ddcf00bf5f6427494995e8f4cfba34f71c2/assets/img/mbjj.jpg)
  
 > Telkomsel's free internet quota program for remote learning during COVID-19. I built the database, the hourly data load and the lookup menu that let customer service check whether a customer is on the list.
  
-**Role:** Developer · **Period:** 2020-2022 · **Type:** Web application and database · **Context:** Internal system at Telkomsel · **Team:** Me, with Telkomsel's IT team and the customer service team, working remotely over video calls
+| **Role:** | Developer | 
+|-----------|-----------|
+| **Period:** | 2020-2022 |
+| **Type:** | Web application and database |
+| **Context:** | Internal system at Telkomsel |
+| **Team:** | Me, with Telkomsel's IT team and the customer service team |
  
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![Oracle Database](https://img.shields.io/badge/Oracle_Database-F80000?style=flat&logo=oracle&logoColor=white) ![Cron job](https://img.shields.io/badge/Cron_job-555555?style=flat)
  
