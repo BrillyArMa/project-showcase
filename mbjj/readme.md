@@ -57,3 +57,13 @@ flowchart LR
 | Telkomsel's IT team | Received the data from Kemendikbud and Dukcapil, kept only Telkomsel customers, and worked out who qualified for the free quota |
 | Me, as developer | Built the Oracle database, the hourly cron job that fills it, and the new lookup menu. The web application itself already existed and was not mine. |
 | Customer service agents | Used the menu to check customers, and escalated to IT when a number was not found |
+
+## Key decisions
+ 
+| Decision | Why |
+|---|---|
+| **A menu in a tool agents already used** | Agents didn't have to learn or switch to another application. |
+| **Look up by phone number, not by query** | Anyone on the customer service team can answer a customer in moments, without technical skills. |
+| **Only filtered data enters the database** | The IT team filters the government data first, so the database only holds the Telkomsel customers who matter for this program. |
+| **Load every hour** | The data is large and the time to load it varied. An hour was a safe window for a load to finish completely. |
+| **Not found means escalate** | If a number isn't on the list, the agent has a clear next step: escalate to IT so the customer can be added. |
