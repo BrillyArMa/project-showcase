@@ -73,3 +73,7 @@ flowchart LR
 **Making sure the load really finishes, into the right tables.** The volume of data was large, and loading time was unpredictable. The cron job had to run to the end without errors in its log and fill the correct tables. An hourly schedule gave it a safe margin, and I checked the logs to confirm each run finished.
  
 **Phone numbers typed in different ways.** Agents typed the number as `0812...` or as `62812...`, depending on habit. The lookup had to give the same answer either way, so I handled both formats.
+
+## Evidence
+ 
+This is an internal system built around personal data, so no screenshots are shown.
