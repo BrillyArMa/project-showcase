@@ -77,3 +77,7 @@ flowchart LR
 ## Evidence
  
 This is an internal system built around personal data, so no screenshots are shown.
+
+## Where this fits
+ 
+The same approach suits any support team that needs to check a list quickly, such as eligibility checks, memberships, subsidies or loyalty programs, and any setup where a partner sends data that has to be loaded into a database on a schedule.
