@@ -49,3 +49,11 @@ flowchart LR
     MENU -->|"looks up"| DB
     MENU -->|"not found"| IT
 ```
+
+## Who did what
+ 
+| Who | What they did |
+|---|---|
+| Telkomsel's IT team | Received the data from Kemendikbud and Dukcapil, kept only Telkomsel customers, and worked out who qualified for the free quota |
+| Me, as developer | Built the Oracle database, the hourly cron job that fills it, and the new lookup menu. The web application itself already existed and was not mine. |
+| Customer service agents | Used the menu to check customers, and escalated to IT when a number was not found |
