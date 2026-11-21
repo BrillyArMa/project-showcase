@@ -15,3 +15,9 @@
 - **In daily use by customer service.** From 2020 to 2022, while I was at Telkomsel, customer service agents used it whenever a customer came in saying they hadn't received the free quota.
 - **Two data sources, loaded automatically.** Data from Kemendikbud and Dukcapil, filtered by Telkomsel's IT team, reached the database every hour without anyone loading it by hand.
 - **One phone number is all an agent types.** No database knowledge or queries are needed to check a customer.
+
+## The problem
+ 
+During the pandemic, Telkomsel gave free internet quota to students, teachers, university students and lecturers across Indonesia, to support learning from home. Who qualified depended on lists built from government data.
+ 
+When someone who should have received the quota said they hadn't, customer service needed to know whether that person was on the list. Checking meant opening the database and knowing how to query it, which is not what customer service staff are there to do.
