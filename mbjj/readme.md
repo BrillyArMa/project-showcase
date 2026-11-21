@@ -9,3 +9,9 @@
 > 🔒 **Confidentiality note:** This is an internal Telkomsel system, so it is described at process level. No data, screenshots or system details are shown, and the diagram is redrawn.
  
 > ℹ️ **Status:** The free quota program has ended, so as far as I know this tool is no longer in use.
+
+## Results
+ 
+- **In daily use by customer service.** From 2020 to 2022, while I was at Telkomsel, customer service agents used it whenever a customer came in saying they hadn't received the free quota.
+- **Two data sources, loaded automatically.** Data from Kemendikbud and Dukcapil, filtered by Telkomsel's IT team, reached the database every hour without anyone loading it by hand.
+- **One phone number is all an agent types.** No database knowledge or queries are needed to check a customer.
