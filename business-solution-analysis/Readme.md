@@ -97,3 +97,7 @@ These are wireframes I drew for BRDs. They use sample data, and internal names a
 | *An executive summary dashboard: key figures, traffic by channel and a date range filter* | *A repository page: filter the data, then view it or download it as Excel or CSV* |
 | ![Service performance wireframe](./img/bsa-3-service-va.png) | |
 | *A service performance page: the top intents and sessions of a virtual assistant, by channel* | |
+
+## Where this fits
+ 
+The same way of working suits any team where business and IT need a translator: dashboards and reporting projects, internal tools, and data migrations.
