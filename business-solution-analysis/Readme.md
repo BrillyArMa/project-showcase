@@ -67,3 +67,13 @@ flowchart LR
 | Me, as technical liaison | Heard the problem and wrote documents, presentations and wireframes, in plain language for business users and in technical terms for IT. Followed up and tested while IT built. |
 | Telkomsel's IT team | Built the solutions, and judged what was possible, how hard it was and how long it would take |
 | Reviewers (a GM and a VP) | Checked that the request was followed up and fit the company's goals (OKRs) |
+
+## Key decisions
+ 
+| Decision | Why |
+|---|---|
+| **A wireframe in the same week** | People react best to something they can see. Agreeing on a picture first means IT's time isn't spent on the wrong thing. |
+| **Two conversations, two languages** | Business users hear plain language. The IT team hears the technical details, such as which tables to use and when data-transfer jobs run. |
+| **No time estimate until the solution is agreed** | Once the business user approves the wireframe, I give them an estimate, so the number is about the right solution. |
+| **Honest about technical limits** | When a technical problem comes up, I explain it plainly to the business user and bring a solution or an alternative they can accept. |
+| **Flexible about the tool** | A dashboard could be built in Tableau or as a website. I suggest what fits, and follow what IT and the business user decide. |
