@@ -58,3 +58,12 @@ flowchart LR
 **Development and testing.** The IT team builds it. I monitor progress, follow up on any problems, and test the result against the request without the business user present. A common challenge at this stage is that users change their request or add new ones.
  
 **Production.** I hand it over to the business users. If there is an error in the data or the application, it gets fixed. A new idea becomes a new request.
+
+## Who did what
+ 
+| Who | What they did |
+|---|---|
+| Business users | Brought the problem, and decided whether the proposed solution fit |
+| Me, as technical liaison | Heard the problem and wrote documents, presentations and wireframes, in plain language for business users and in technical terms for IT. Followed up and tested while IT built. |
+| Telkomsel's IT team | Built the solutions, and judged what was possible, how hard it was and how long it would take |
+| Reviewers (a GM and a VP) | Checked that the request was followed up and fit the company's goals (OKRs) |
