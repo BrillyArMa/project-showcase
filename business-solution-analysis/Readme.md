@@ -19,3 +19,17 @@
 Business users know their problem, but not the technology. The IT team knows the technology, but not the business process. Requests got lost in the gap between the two.
  
 One example: a team that analyzed data had to download it from the database, which was slow and sometimes dropped the session. Then they wrote long queries, where a typo in a date or a category could quietly give wrong results. After that they built the same charts again, over and over.
+
+## The solution
+ 
+As technical liaison, I was the person in the middle. I met the business user, sketched a solution as a wireframe, and agreed it with them. Then I discussed it with the IT team in technical terms and wrote the BRD for review. While IT built it, I followed up on progress and tested the result against the request.
+ 
+For the example above, I proposed a dashboard built in Tableau, where the team could filter the data and download it themselves.
+ 
+**What I produced**
+ 
+- Business requirement documents (BRDs) for dashboards and internal tools.
+- Presentations and wireframes in plain language for business users.
+- Technical notes for IT: which tables to use, and when the data-transfer jobs run.
+- Follow-up, monitoring and testing while IT was building.
+- A map of the active databases and tables for the Oracle to Hadoop migration.
