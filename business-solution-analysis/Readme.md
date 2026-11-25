@@ -13,3 +13,9 @@
 - **4+ BRDs** written for dashboards and internal tools. Each one went to a GM and a VP for review before being handed to the IT team to build.
 - **The people who used the dashboards said they helped.** They told me they were happy, because it made their work easier and their analysis faster, and they thanked me for it.
 - **A database migration planned at about five working days.** I mapped the Oracle databases and tables still in active use, so they could be moved to Hadoop in priority order.
+
+## The problem
+ 
+Business users know their problem, but not the technology. The IT team knows the technology, but not the business process. Requests got lost in the gap between the two.
+ 
+One example: a team that analyzed data had to download it from the database, which was slow and sometimes dropped the session. Then they wrote long queries, where a typo in a date or a category could quietly give wrong results. After that they built the same charts again, over and over.
