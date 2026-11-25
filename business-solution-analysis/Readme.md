@@ -53,3 +53,8 @@ flowchart LR
     E --> F
     G --> H
 ```
+**Planning.** In the same week I heard an idea, I turned it into a presentation and a wireframe and went back to the business user to check it matched what they wanted. Only then did I take it to IT to talk about whether it could be built, what the challenges were and how long it would take.
+ 
+**Development and testing.** The IT team builds it. I monitor progress, follow up on any problems, and test the result against the request without the business user present. A common challenge at this stage is that users change their request or add new ones.
+ 
+**Production.** I hand it over to the business users. If there is an error in the data or the application, it gets fixed. A new idea becomes a new request.
