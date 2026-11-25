@@ -8,3 +8,8 @@
  
 > 🔒 **Confidentiality note:** This is internal Telkomsel work, so it is described at process level. No BRD content, metrics, business figures or system details are shown.
 
+## Results
+ 
+- **4+ BRDs** written for dashboards and internal tools. Each one went to a GM and a VP for review before being handed to the IT team to build.
+- **The people who used the dashboards said they helped.** They told me they were happy, because it made their work easier and their analysis faster, and they thanked me for it.
+- **A database migration planned at about five working days.** I mapped the Oracle databases and tables still in active use, so they could be moved to Hadoop in priority order.
