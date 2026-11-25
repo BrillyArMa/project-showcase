@@ -77,3 +77,7 @@ flowchart LR
 | **No time estimate until the solution is agreed** | Once the business user approves the wireframe, I give them an estimate, so the number is about the right solution. |
 | **Honest about technical limits** | When a technical problem comes up, I explain it plainly to the business user and bring a solution or an alternative they can accept. |
 | **Flexible about the tool** | A dashboard could be built in Tableau or as a website. I suggest what fits, and follow what IT and the business user decide. |
+
+## Data migration: Oracle to Hadoop
+ 
+The databases and tables still in use on Oracle had to move to Hadoop. I mapped which ones were actively used and set them as the first priority, then passed the list to the IT team with an estimate of about five working days. As each table became ready, I checked that its data was in Hadoop and matched, under conditions I had agreed with IT.
