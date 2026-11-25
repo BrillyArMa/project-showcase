@@ -33,3 +33,23 @@ For the example above, I proposed a dashboard built in Tableau, where the team c
 - Technical notes for IT: which tables to use, and when the data-transfer jobs run.
 - Follow-up, monitoring and testing while IT was building.
 - A map of the active databases and tables for the Oracle to Hadoop migration.
+
+## How it works
+ 
+```mermaid
+flowchart LR
+    subgraph PL["Planning"]
+        A["Listen to the<br/>business user"] --> B["Wireframe, then<br/>confirm with them"]
+        B --> C["Time estimate<br/>for the user"]
+        C --> D["Technical meeting<br/>with IT"]
+        D --> E["BRD reviewed by<br/>a GM and a VP"]
+    end
+    subgraph DT["Development and testing"]
+        F["IT builds"] --> G["Follow up on progress<br/>and test against the request"]
+    end
+    subgraph PR["Production"]
+        H["Handed over to the<br/>business user"] --> I["Fixes, or a new request<br/>for new ideas"]
+    end
+    E --> F
+    G --> H
+```
