@@ -81,3 +81,9 @@ flowchart LR
 ## Data migration: Oracle to Hadoop
  
 The databases and tables still in use on Oracle had to move to Hadoop. I mapped which ones were actively used and set them as the first priority, then passed the list to the IT team with an estimate of about five working days. As each table became ready, I checked that its data was in Hadoop and matched, under conditions I had agreed with IT.
+
+## Challenges and lessons
+ 
+**Changes while it's being built.** A business user would sometimes want to remove or add a feature while IT was already working. Since I stood in the middle, I looked at IT's progress first. If the work was more than 80% done, I asked the user to let it finish as planned, and prepared a new BRD for the changes. I also asked IT to finish about three days ahead of the target: two days for them, and one day for me to test.
+ 
+**Saying what can't be done.** Technical problems sometimes meant a request couldn't be built the way it was asked. I explained that honestly to the business user in non-technical language, with a solution or suggestion they could accept, instead of leaving them with just a "no".
