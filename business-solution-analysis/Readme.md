@@ -92,12 +92,20 @@ The databases and tables still in use on Oracle had to move to Hadoop. I mapped 
  
 These are wireframes I drew for BRDs. They use sample data, and internal names are removed. They are the kind of picture I showed business users in the same week as the first meeting.
  
-| ![Executive summary wireframe](./img/bsa-1-executive.png) | ![Repository wireframe](./img/bsa-2-repository.png) |
+| ![Executive summary wireframe](img/bsads-1-executive.png) | ![Postpaid consumer wireframe](img/bsads-2-postpaid.png) |
 |---|---|
-| *An executive summary dashboard: key figures, traffic by channel and a date range filter* | *A repository page: filter the data, then view it or download it as Excel or CSV* |
-| ![Service performance wireframe](./img/bsa-3-service-va.png) | |
-| *A service performance page: the top intents and sessions of a virtual assistant, by channel* | |
+| *An executive summary dashboard: key figures, traffic by channel and a date range filter* | *A postpaid consumer dashboard: filters, monthly targets, and revenue target against achievement, nationally and by area* |
+| ![Service performance wireframe](./img/bsads-3-service-va.png) | ![Repository wireframe](./img/bsads-4-repository.png)  |
+| *A service performance page: the top intents and sessions of a virtual assistant, by channel* | *A repository page: filter the data, then view it or download it as Excel or CSV* |
 
 ## Where this fits
  
 The same way of working suits any team where business and IT need a translator: dashboards and reporting projects, internal tools, and data migrations.
+
+## Need something similar?
+ 
+I build web applications and automation workflows that fit how your team or business actually works. Available for remote freelance work (GMT+7).
+ 
+📬 `brilly.arma@gmail.com`
+ 
+🌐 [Portfolio website](https://brillyarma.github.io/) · [← Back to all projects](../README.md)
