@@ -46,3 +46,15 @@ It already runs a real project: the WhatsApp booking bot for Cendana Music Studi
 | 2025              | I started designing a way to reach it from a smartphone and a laptop, from anywhere with internet. |
 | Late 2025 to 2026 | The system was finished, and I use it every day.                                                   |
 
+## How it works
+
+```mermaid
+flowchart LR
+    PH["Smartphone"] -->|"private VPN<br/>(Tailscale)"| LM
+    LP["Laptop without a GPU"] -->|"private VPN<br/>(Tailscale)"| LM
+    LP -->|"Cloudflare"| N
+    subgraph PC["My PC: RTX 4060 Ti 16 GB, 128 GB RAM"]
+        LM["LM Studio<br/>runs the AI model"]
+        N["n8n in Docker"] -->|"asks the model"| LM
+    end
+```
