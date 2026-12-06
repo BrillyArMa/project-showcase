@@ -24,3 +24,16 @@
 ## The problem
 
 I wanted to use AI with my own data without depending on each provider's data policy, and without paying a subscription. I also needed it on my smartphone and on a laptop with no GPU, not only at the one computer that runs the model.
+
+## The solution
+
+I run the models on my PC with LM Studio. My phone and laptop connect to it through a private VPN (Tailscale), and I use the LMSA app on the phone to chat with it. n8n runs on the same PC in Docker, and Cloudflare lets me reach it from my laptop, so I can work on workflows that use the AI without editing the project on the server directly.
+
+The PC is a consumer machine with an RTX 4060 Ti (16 GB) and 128 GB of RAM, and it is on almost all the time. It carries the load for every other device, and a large UPS keeps it running through short power cuts, which are rare where it sits. The models I use are open ones such as Gemma 4 12B, Qwen 3.5 9B and Qwen 3.8 27B.
+
+It already runs a real project: the WhatsApp booking bot for Cendana Music Studio runs on this setup.
+
+**What it supports**
+
+- **n8n:** the main reason for the whole setup. I build and test workflows on the private models before they go anywhere near a client.
+- **OnlyOffice and ComfyUI:** supporting services that run alongside it.
