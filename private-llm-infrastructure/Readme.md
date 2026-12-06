@@ -1,5 +1,7 @@
 # Private LLM Infrastructure
 
+![Private LLM Infrastructure Picture](https://brillyarma.github.io/assets/img/Private-LLM-Deployment_RL.png) 
+
 > A private AI setup at home. The models run on my own PC, and my phone and laptop reach them from anywhere over a private VPN. My personal data stays on my hardware, and testing doesn't cost anything per token.
 
 | **Role:**   | AI Automation Engineer | 
