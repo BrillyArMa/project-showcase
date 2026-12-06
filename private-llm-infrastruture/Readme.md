@@ -20,3 +20,7 @@
 - **A real project runs on it.** The WhatsApp booking bot for Cendana Music Studio runs on this setup.
 - **Any device, anywhere.** A smartphone and a laptop without a GPU can both use the AI whenever they have an internet connection.
 - **Fast enough to use every day.** On this hardware, the models I run respond quickly.
+
+## The problem
+
+I wanted to use AI with my own data without depending on each provider's data policy, and without paying a subscription. I also needed it on my smartphone and on a laptop with no GPU, not only at the one computer that runs the model.
