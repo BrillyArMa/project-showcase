@@ -68,3 +68,8 @@ flowchart LR
 | **One PC runs the model, the other devices just connect** | A smartphone and a laptop without a GPU can't run these models, but they don't need to.                                                                                                                                                                                   |
 | **Private models first, a paid model only when needed**   | I test n8n workflows on my own models without limit. If a client project ever needs a paid model, I switch only for that project, once the workflow works. Today the Cendana bot runs on the local model, and a hosted AI service is only its backup for long power cuts. |
 
+## Challenges and lessons
+
+**Making a smaller model good enough.** I develop and test n8n workflows on models that are smaller than the paid ones. If a small model already gives good answers, a commercial model would do even better. So the real work is tuning the workflow until even the smaller model responds well.
+
+**Using one PC from every device.** A smartphone and a laptop without a GPU can't run these models. I made the PC the one place where the model runs, and connected the other devices to it over a private VPN, with an app on the phone to talk to it. It took from 2024 to 2026 to get from a setup that only worked at the PC to one that works anywhere there is internet.
