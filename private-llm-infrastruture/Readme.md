@@ -58,3 +58,13 @@ flowchart LR
         N["n8n in Docker"] -->|"asks the model"| LM
     end
 ```
+
+## Key decisions
+
+| Decision                                                  | Why                                                                                                                                                                                                                                                                       |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Run the model on my own PC**                            | My personal data stays on my own hardware, instead of depending on each provider's data policy.                                                                                                                                                                           |
+| **Reach it through a private VPN**                        | The phone and the laptop connect to the PC through Tailscale, from anywhere there is internet.                                                                                                                                                                            |
+| **One PC runs the model, the other devices just connect** | A smartphone and a laptop without a GPU can't run these models, but they don't need to.                                                                                                                                                                                   |
+| **Private models first, a paid model only when needed**   | I test n8n workflows on my own models without limit. If a client project ever needs a paid model, I switch only for that project, once the workflow works. Today the Cendana bot runs on the local model, and a hosted AI service is only its backup for long power cuts. |
+
