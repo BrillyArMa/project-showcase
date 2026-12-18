@@ -4,8 +4,9 @@
 
 > A web app that replaced Google Forms and spreadsheets for GraPARI, Telkomsel's customer service outlets. Outlets report once, in one place, and the numbers are calculated for them.
 
-| **Role** | Developer |
+| At a glance | Details |
 |---|---|
+| **Role** | Developer |
 | **Period** | 2020-2022 |
 | **Type** | Web application |
 | **Context** | Internal system at Telkomsel |
