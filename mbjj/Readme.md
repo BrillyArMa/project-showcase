@@ -4,8 +4,9 @@
  
 > Telkomsel's free internet quota program for remote learning during COVID-19. I built the database, the hourly data load and the lookup menu that let customer service check whether a customer is on the list.
  
-| **Role:** | Developer | 
+| At a glance | Details |
 |-----------|-----------|
+| **Role:** | Developer | 
 | **Period:** | 2020-2022 |
 | **Type:** | Web application and database |
 | **Context:** | Internal system at Telkomsel |
