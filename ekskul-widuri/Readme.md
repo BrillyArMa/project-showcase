@@ -4,8 +4,9 @@
 
 > A website for a high school's extracurricular activities. Students find the activities, sign up online and see their grades, and teachers run their own pages.
 
-| **Role:**    | Developer                                             |
+| At a glance  | Details                                               |
 | ------------ | ----------------------------------------------------- |
+| **Role:**    | Developer                                             |
 | **Period:**  | 2017-2019                                             |
 | **Type:**    | Web application                                       |
 | **Context:** | University project, used by SMA Widuri                |
