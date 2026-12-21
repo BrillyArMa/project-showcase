@@ -1,6 +1,6 @@
 # Business Solution Analysis & Data Strategy
 
-![Business Solution Analysis & Data Strategy Picture](https://brillyarma.github.io/assets/img/executive-interaction-date-filter.png)
+![Business Solution Analysis & Data Strategy Picture](https://brillyarma.github.io/assets/img/executive-interaction-date-filter-crop.png)
 
 > I sat between business users and Telkomsel's IT team. I listened to the problem, turned it into wireframes and business requirement documents (BRDs), and followed the work through to production.
  
